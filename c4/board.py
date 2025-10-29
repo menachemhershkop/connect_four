@@ -1,14 +1,14 @@
 def create_board(cols: int = 7, rows: int = 6) -> list[list[str]]:
-    return [["*" for _ in range(cols)] for _ in range(rows)]
+    return [["-" for _ in range(cols)] for _ in range(rows)]
 
 def column_is_full(board: list[list[str]], col: int) -> bool:
     for i in board:
-        if col[i]=="*":
+        if col[i]=="-":
             return False
         return True
 def drop_disc(board: list[list[str]], col: int, mark: str) -> tuple[int,int] | None:
-    for i,j in enumerate(board):
-        for x,y in enumerate(j):
+    for i in board:
+        if i[bol]=="-":
             pass
 
 
